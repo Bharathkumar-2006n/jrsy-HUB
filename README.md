@@ -1,16 +1,71 @@
-# React + Vite
+# JRSY-HUB ⚽
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### A Football Jersey Shopping Website
 
-Currently, two official plugins are available:
+JRSY-HUB is a React-based football jersey shopping website where users can explore and shop for jerseys from popular national teams and football clubs.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌐 Live Website
 
-## React Compiler
+https://jrsy-hub.vercel.app/
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- Browse National Team Jerseys
+- Explore Club Jerseys
+- Discover Elite Jerseys
+- Search and filter jerseys
+- Add products to cart
+- User Login and Registration
+- User Profile and My Orders
+- Checkout with Cash on Delivery
+- Responsive design for mobile and desktop
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Technologies Used
+
+- React
+- Vite
+- JavaScript
+- HTML
+- CSS
+
+## 💻 Run Locally
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Bharathkumar-2006n/jrsy-HUB.git
+   ```
+
+2. Open the project folder:
+
+   ```bash
+   cd jrsy-HUB
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL shown in the terminal.
+
+## 🚀 Deployment
+
+This project is deployed using Vercel.
+
+## 👨‍💻 Developer
+
+**Bharath Kumar Neerukonda**
+
+GitHub: https://github.com/Bharathkumar-2006n
+
+---
+
+© 2026 JRSY-HUB. All Rights Reserved.
