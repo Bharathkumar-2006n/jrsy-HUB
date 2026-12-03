@@ -1,0 +1,198 @@
+.elite-heading {
+    text-align: center;
+    padding: 50px 20px 35px;
+}
+
+.elite-heading h1 {
+    color: #FF6A00;
+    font-size: 38px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.elite-heading h5 {
+    color: #FFFFFF;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.elite-heading p {
+    color: #CCCCCC;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.elite-heading a {
+    color: #FF6A00;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.elite-heading a:hover {
+    color: #FE8205;
+}
+
+.elite-page {
+    width: 90%;
+    margin: 0 auto;
+    padding: 20px 0 50px;
+}
+
+.elite-grid {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.elite-card {
+    width: 50%;
+    padding: 15px;
+    background-color: #111923;
+    border: 1px solid #26313D;
+    border-radius: 10px;
+    color: #FFFFFF;
+}
+
+.elite-card:hover {
+    border-color: #FF6A00;
+}
+
+.elite-images {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+
+.elite-image-box {
+    width: 50%;
+    height: 280px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background-color: #171C24;
+    border-radius: 6px;
+}
+
+.elite-image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.elite-details {
+    padding: 15px 5px 5px;
+}
+
+.elite-details h3 {
+    color: #FFFFFF;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0 0 8px;
+}
+
+.elite-details p {
+    color: #CCCCCC;
+    font-size: 15px;
+    margin: 0 0 10px;
+}
+
+.elite-details .elite-nickname {
+    color: #FF6A00;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.elite-details h4 {
+    color: #FF6A00;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0 0 15px;
+}
+
+.elite-details button {
+    width: 100%;
+    padding: 11px;
+    background-color: #FF6A00;
+    border: none;
+    border-radius: 5px;
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.elite-details button:hover {
+    background-color: #E65F00;
+}
+
+.elite-footer {
+    text-align: center;
+    padding: 15px 0;
+    border-top: 1px solid #343B43;
+}
+
+.elite-footer p {
+    color: #CCCCCC;
+    margin: 0;
+}
+
+@media (max-width: 1000px) {
+    .elite-card {
+        width: 100%;
+    }
+
+    .elite-image-box {
+        height: 320px;
+    }
+}
+
+@media (max-width: 600px) {
+    .elite-heading {
+        padding-top: 30px;
+    }
+
+    .elite-heading h1 {
+        font-size: 28px;
+    }
+
+    .elite-page {
+        width: 95%;
+    }
+
+    .elite-card {
+        padding: 10px;
+    }
+
+    .elite-image-box {
+        height: 230px;
+    }
+
+    .elite-details h3 {
+        font-size: 18px;
+    }
+
+    .elite-details p {
+        font-size: 13px;
+    }
+
+    .elite-details h4 {
+        font-size: 17px;
+    }
+
+    .elite-details button {
+        font-size: 14px;
+        padding: 10px;
+    }
+}
+
+@media (max-width: 400px) {
+    .elite-image-box {
+        height: 190px;
+    }
+}
+.elite-details p:nth-of-type(2) {
+    color: #FFFFFF;
+}

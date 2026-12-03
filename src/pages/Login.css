@@ -1,0 +1,256 @@
+* {
+    box-sizing: border-box;
+}
+
+.auth-page {
+    width: 100%;
+    min-height: 75vh;
+    padding: 35px 20px 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #FFFFFF;
+}
+
+.auth-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.auth-card {
+    width: 100%;
+    border: 1px solid #34383E;
+    border-radius: 7px;
+    padding: 26px;
+}
+
+.auth-login {
+    max-width: 560px;
+    background: #141C26;
+    border: 1px solid #34383E;
+}
+
+.auth-signup {
+    max-width: 520px;
+    background: #141C26;
+    border: 1px solid #34383E;
+    padding: 25px 30px;
+}
+
+.auth-card h2 {
+    text-align: center;
+    color: #FF6A00;
+    font-size: 30px;
+    font-weight: 500;
+    margin: 5px 0 24px;
+}
+
+.auth-signup h2 {
+    font-size: 29px;
+    margin-bottom: 24px;
+}
+
+.auth-field {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-bottom: 17px;
+}
+
+.auth-field label {
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.auth-field input {
+    width: 100%;
+    height: 46px;
+    padding: 10px 13px;
+    border: none;
+    border-radius: 7px;
+    background: #F0EFE8;
+    color: #111111;
+    font-size: 16px;
+    outline: none;
+}
+
+.auth-field input:focus {
+    outline: 2px solid #FF6A00;
+}
+
+.auth-btn {
+    width: 100%;
+    height: 46px;
+    border: none;
+    border-radius: 8px;
+    background-color: #FF6A00;
+    color: #FFFFFF;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.auth-btn:hover {
+    background-color: #FE8205;
+}
+
+.auth-switch {
+    text-align: center;
+    color: #FFFFFF;
+    font-size: 15px;
+    margin: 18px 0 4px;
+}
+
+.auth-switch span {
+    color: #FF6A00;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.auth-switch span:hover {
+    color: #FE8205;
+    text-decoration: underline;
+}
+
+.auth-message {
+    text-align: center;
+    color: #FF6A00;
+    font-size: 14px;
+    margin: 12px 0 0;
+}
+
+.auth-terms {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin: 0 0 18px;
+    color: #FFFFFF;
+    font-size: 13px;
+}
+
+.auth-terms input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    accent-color: #FF6A00;
+    cursor: pointer;
+}
+
+.auth-terms label {
+    margin: 0;
+}
+
+.auth-terms span {
+    color: #FF6A00;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.auth-terms span:hover {
+    color: #FE8205;
+    text-decoration: underline;
+}
+
+/* Terms and Conditions */
+
+.terms-container {
+    width: 100%;
+    padding: 30px 7%;
+    display: block;
+    color: #FFFFFF;
+}
+
+.terms-card {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    background: transparent;
+    border: 1px solid #34383E;
+    padding: 30px;
+    border-radius: 5px;
+    text-align: left;
+}
+
+.terms-card h1,
+.terms-card h2 {
+    color: #FF6A00;
+    text-align: left;
+    margin: 0 0 25px;
+}
+
+.terms-card h3 {
+    color: #FF6A00;
+    margin: 22px 0 8px;
+}
+
+.terms-card p {
+    color: #FFFFFF;
+    line-height: 1.7;
+    margin: 0 0 14px;
+}
+
+.terms-back,
+.terms-card button {
+    display: block;
+    position: static;
+    margin: 30px 0 0;
+    padding: 11px 20px;
+    background-color: #FF6A00;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background-color 0.2s ease;
+}
+
+.terms-back:hover,
+.terms-card button:hover {
+    background-color: #FE8205;
+}
+
+@media (max-width: 600px) {
+    .auth-page {
+        min-height: 75vh;
+        padding: 25px 15px 40px;
+    }
+
+    .auth-card {
+        padding: 22px 18px;
+    }
+
+    .auth-card h2 {
+        font-size: 26px;
+        margin-bottom: 22px;
+    }
+
+    .auth-field label {
+        font-size: 15px;
+    }
+
+    .auth-field input {
+        height: 44px;
+    }
+
+    .auth-btn {
+        height: 45px;
+        font-size: 16px;
+    }
+
+    .auth-switch {
+        font-size: 14px;
+    }
+
+    .terms-container {
+        padding: 20px 15px;
+    }
+
+    .terms-card {
+        padding: 20px 17px;
+    }
+}

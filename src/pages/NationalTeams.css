@@ -1,0 +1,213 @@
+.national-teams-page {
+    width: 90%;
+    margin: 0 auto;
+    padding: 35px 0 60px;
+    color: #FFFFFF;
+}
+
+.national-teams-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.national-teams-heading h1 {
+    color: #FF6A00;
+    font-size: 36px;
+    font-weight: bold;
+    margin: 0 0 10px;
+}
+
+.national-teams-heading p {
+    color: #FFFFFF;
+    font-size: 16px;
+    margin: 0;
+}
+
+.national-teams-filters {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.national-teams-filters input,
+.national-teams-filters select {
+    height: 45px;
+    padding: 10px 14px;
+    border: 1px solid #CCCCCC;
+    border-radius: 6px;
+    background-color: #FFFFFF;
+    color: #333333;
+    font-size: 14px;
+}
+
+.national-teams-filters input {
+    flex: 1;
+    min-width: 0;
+}
+
+.national-teams-filters input::placeholder {
+    color: #777777;
+}
+
+.national-teams-filters select {
+    width: 17%;
+    cursor: pointer;
+}
+
+.national-teams-filters select option {
+    background-color: #FFFFFF;
+    color: #333333;
+}
+
+.national-teams-count {
+    color: #CCCCCC;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.national-teams-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 45px 35px;
+    width: 100%;
+}
+
+.national-jersey {
+    min-width: 0;
+    color: #FFFFFF;
+}
+
+.national-jersey-image {
+    width: 100%;
+    height: 280px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 18px;
+    overflow: hidden;
+}
+
+.national-jersey-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.national-jersey-details h3 {
+    color: #FFFFFF;
+    font-size: 19px;
+    font-weight: bold;
+    margin: 0 0 10px;
+}
+
+.national-jersey-details p {
+    color: #CCCCCC;
+    font-size: 15px;
+    margin: 0 0 10px;
+}
+
+.national-jersey-details h4 {
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0 0 15px;
+}
+
+.national-jersey-details button {
+    width: 100%;
+    padding: 11px;
+    background-color: #FF6A00;
+    border: none;
+    border-radius: 5px;
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.national-jersey-details button:hover {
+    background-color: #E65F00;
+}
+
+.national-teams-empty {
+    text-align: center;
+    padding: 50px 0;
+    color: #CCCCCC;
+}
+
+@media (max-width: 1000px) {
+    .national-teams-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 35px 25px;
+    }
+
+    .national-teams-filters select {
+        width: 20%;
+    }
+}
+
+@media (max-width: 750px) {
+    .national-teams-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px 20px;
+    }
+
+    .national-teams-filters {
+        flex-wrap: wrap;
+    }
+
+    .national-teams-filters input {
+        flex: 1 1 100%;
+    }
+
+    .national-teams-filters select {
+        width: calc(33.33% - 8px);
+        flex: 1;
+    }
+}
+
+@media (max-width: 500px) {
+    .national-teams-page {
+        width: 92%;
+        padding-top: 25px;
+    }
+
+    .national-teams-heading h1 {
+        font-size: 28px;
+    }
+
+    .national-jersey-image {
+        height: 220px;
+    }
+
+    .national-jersey-details h3 {
+        font-size: 16px;
+    }
+
+    .national-jersey-details p {
+        font-size: 13px;
+    }
+
+    .national-jersey-details h4 {
+        font-size: 16px;
+    }
+
+    .national-jersey-details button {
+        font-size: 13px;
+        padding: 10px 5px;
+    }
+}
+
+@media (max-width: 360px) {
+    .national-teams-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .national-jersey-image {
+        height: 260px;
+    }
+}

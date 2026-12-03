@@ -1,0 +1,215 @@
+.club-page {
+    width: 90%;
+    margin: 0 auto;
+    padding: 35px 0 60px;
+    color: #FFFFFF;
+}
+
+.club-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.club-heading h1 {
+    color: #FF6A00;
+    font-size: 36px;
+    font-weight: bold;
+    margin: 0 0 10px;
+}
+
+.club-heading p {
+    color: #FFFFFF;
+    font-size: 16px;
+    margin: 0;
+}
+
+.club-filters {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.club-filters input,
+.club-filters select {
+    height: 45px;
+    padding: 10px 14px;
+    border: 1px solid #CCCCCC;
+    border-radius: 6px;
+    background-color: #FFFFFF;
+    color: #333333;
+    font-size: 14px;
+}
+
+.club-filters input {
+    flex: 1;
+    min-width: 0;
+}
+
+.club-filters input::placeholder {
+    color: #777777;
+}
+
+.club-filters select {
+    width: 20%;
+    cursor: pointer;
+}
+
+.club-filters select option {
+    background-color: #FFFFFF;
+    color: #333333;
+}
+
+.club-results {
+    color: #CCCCCC;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.club-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 45px 35px;
+    width: 100%;
+}
+
+.club-jersey {
+    width: calc(25% - 27px);
+    min-width: 0;
+    color: #FFFFFF;
+}
+
+.club-jersey-image {
+    width: 100%;
+    height: 280px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 18px;
+    overflow: hidden;
+}
+
+.club-jersey-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.club-jersey-details h3 {
+    color: #FFFFFF;
+    font-size: 19px;
+    font-weight: bold;
+    margin: 0 0 10px;
+}
+
+.club-jersey-details p {
+    color: #CCCCCC;
+    font-size: 15px;
+    margin: 0 0 10px;
+}
+
+.club-jersey-details h4 {
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0 0 15px;
+}
+
+.club-jersey-details button {
+    width: 100%;
+    padding: 11px;
+    background-color: #FF6A00;
+    border: none;
+    border-radius: 5px;
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.club-jersey-details button:hover {
+    background-color: #E65F00;
+}
+
+.club-no-results {
+    text-align: center;
+    padding: 50px 0;
+    color: #CCCCCC;
+}
+
+@media (max-width: 1000px) {
+    .club-jersey {
+        width: calc(33.33% - 24px);
+    }
+
+    .club-filters select {
+        width: 20%;
+    }
+}
+
+@media (max-width: 750px) {
+    .club-grid {
+        gap: 30px 20px;
+    }
+
+    .club-jersey {
+        width: calc(50% - 10px);
+    }
+
+    .club-filters {
+        flex-wrap: wrap;
+    }
+
+    .club-filters input {
+        flex: 1 1 100%;
+    }
+
+    .club-filters select {
+        width: calc(33.33% - 8px);
+        flex: 1;
+    }
+}
+
+@media (max-width: 500px) {
+    .club-page {
+        width: 92%;
+        padding-top: 25px;
+    }
+
+    .club-heading h1 {
+        font-size: 28px;
+    }
+
+    .club-jersey-image {
+        height: 220px;
+    }
+
+    .club-jersey-details h3 {
+        font-size: 16px;
+    }
+
+    .club-jersey-details p {
+        font-size: 13px;
+    }
+
+    .club-jersey-details h4 {
+        font-size: 16px;
+    }
+
+    .club-jersey-details button {
+        font-size: 13px;
+        padding: 10px 5px;
+    }
+}
+
+@media (max-width: 360px) {
+    .club-jersey {
+        width: 100%;
+    }
+
+    .club-jersey-image {
+        height: 260px;
+    }
+}
